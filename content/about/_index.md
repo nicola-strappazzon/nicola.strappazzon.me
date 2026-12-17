@@ -1,14 +1,16 @@
 +++
-draft = true
+draft = false
 title = 'Acerca de mí'
 +++
 
-Desde temprana edad me apasionaron los ordenadores, fue mi inspiración para estudiar en la Universidad y obtener el título de Licenciado en Computación, allí descubrí mi curiosidad con las bases de datos, la electrónica vino de familia. Desde entonces me especializo en datos.
+Desde pequeño me apasionaron los ordenadores. Esa pasión me llevó a estudiar en la universidad y licenciarme en Computación, y allí descubrí mi curiosidad por las bases de datos. La electrónica me viene de familia.
 
-Si quieres saber un poco más de mi trayectoria profesional, me puedes visitar en linkedin.
+Desde entonces me especializo en datos: llevo más de 15 años trabajando con bases de datos en empresas con mucho tráfico y grandes volúmenes de información. Hoy ayudo a otras empresas a escalar y optimizar sus bases de datos a través de [DeBeAndo](https://debeando.com), mi consultoría especializada en MySQL y ProxySQL.
 
-## Lemas
+Si quieres saber más de mi trayectoria profesional, puedes encontrarme en [LinkedIn](https://www.linkedin.com/in/nicola-strappazzon-carotenuto/) y en [GitHub](https://github.com/nicola-strappazzon).
 
-"Los problemas se resuelven desde su origen."
+## Lema
 
-Cuando me refiero a su origen e incluso su destino, hago **referencia a las Bases de Datos**, porque cuando alimentas un sistema con basura, obtendrás basura.
+> Los problemas se resuelven desde su origen.
+
+Y cuando hablo del origen, e incluso del destino, me refiero a las bases de datos: si alimentas un sistema con basura, obtendrás basura.

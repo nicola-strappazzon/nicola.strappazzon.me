@@ -1,10 +1,12 @@
 {{ define "main" }}
   {{ if .IsHome }}
+  {{ with where .Site.RegularPages "Type" "posts" }}
   <ul>
-    {{ range where .Site.RegularPages "Type" "posts" }}
+    {{ range . }}
       <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
     {{ end }}
   </ul>
+  {{ end }}
   {{ end }}
   {{ if not .IsHome }}
     {{ if gt (len .Ancestors) 1 }}
