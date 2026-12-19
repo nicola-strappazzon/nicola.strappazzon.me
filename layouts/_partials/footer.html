@@ -1,0 +1,27 @@
+{{- $p := site.Home.Params -}}
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="{{ site.Home.RelPermalink }}"><span class="brand-mark" aria-hidden="true">ns</span><span>{{ site.Title }}</span></a>
+      <p>{{ $p.footer.tagline }}</p>
+    </div>
+    <div class="footer-cols">
+      <div>
+        <p class="footer-title">Contacto</p>
+        <a href="{{ partial "mailto.html" . | strings.TrimSpace }}" data-mail data-mail-text>{{ partial "email-text.html" . }}</a>
+        <a href="{{ site.Params.linkedin }}" rel="me noopener">LinkedIn</a>
+        <a href="{{ site.Params.github }}" rel="me noopener">GitHub</a>
+      </div>
+      <div>
+        <p class="footer-title">{{ $p.footer.more_title }}</p>
+        {{- range site.Menus.more }}
+        <a href="{{ .URL }}">{{ .Name }}</a>
+        {{- end }}
+      </div>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© {{ now.Year }} {{ site.Params.author }} · Textos bajo <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license noopener">CC BY 4.0</a> · Sin cookies</span>
+    <span class="footer-legal"><a href="{{ "aviso-legal/" | relURL }}">Aviso legal</a> · <a href="{{ "privacidad/" | relURL }}">Privacidad</a></span>
+  </div>
+</footer>

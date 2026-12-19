@@ -1,0 +1,35 @@
+{{ define "main" }}
+{{- $mailto := partial "mailto.html" . | strings.TrimSpace -}}
+<article>
+  <header class="page-head">
+    <div class="container">
+      <p class="eyebrow"><a href="{{ .Parent.RelPermalink }}">Artículos</a></p>
+      <h1>{{ .Title }}</h1>
+      <p class="post-meta">
+        Por <a href="{{ site.Home.RelPermalink }}#sobre-mi" rel="author">{{ site.Params.author }}</a> ·
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time> ·
+        {{- if .Params.lastmod }} actualizado el <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod | time.Format ":date_long" }}</time> ·{{ end }}
+        {{ .ReadingTime }} min de lectura
+      </p>
+    </div>
+  </header>
+  <div class="container doc">
+    <div class="prose">
+      {{- if .Params.lastmod }}
+      <p class="post-note">Publicado originalmente en {{ .Date.Year }} y revisado y actualizado en {{ .Lastmod | time.Format "January de 2006" }}.</p>
+      {{- else if lt .Date.Year (sub now.Year 3) }}
+      <p class="post-note">Publicado originalmente en {{ .Date.Year }}. Los conceptos siguen siendo válidos, aunque algunos detalles pueden haber cambiado desde entonces.</p>
+      {{- end }}
+      {{ .Content }}
+    </div>
+    <aside class="doc-aside">
+      {{ partial "toc.html" . }}
+      <div class="post-cta">
+        <h2>¿Tu base de datos necesita una revisión?</h2>
+        <p>Te ayudo a escalar y optimizar MySQL y ProxySQL. La primera conversación no tiene coste.</p>
+        <a class="btn" href="{{ $mailto }}" data-mail>Escríbeme {{ partial "icon.html" "arrow" }}</a>
+      </div>
+    </aside>
+  </div>
+</article>
+{{ end }}

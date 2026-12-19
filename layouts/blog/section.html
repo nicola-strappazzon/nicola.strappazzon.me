@@ -1,0 +1,37 @@
+{{ define "main" }}
+{{- $featured := (where .Pages "Params.featured" true).ByWeight }}
+{{- $rest := (where .Pages "Params.featured" "!=" true).ByDate.Reverse }}
+<header class="page-head">
+  <div class="container">
+    <h1>{{ .Title }}</h1>
+    <p class="lead">{{ .Description }}</p>
+  </div>
+</header>
+<section class="section">
+  <div class="container">
+    {{- with $featured }}
+    <h2 class="list-title">Para CTO y responsables de ingeniería</h2>
+    <div class="grid grid-3 featured-posts">
+      {{- range . }}
+      <a class="featured-post" href="{{ .RelPermalink }}">
+        <h3>{{ .Title }}</h3>
+        <p>{{ .Description }}</p>
+        <span class="post-meta">{{ .ReadingTime }} min de lectura</span>
+      </a>
+      {{- end }}
+    </div>
+    <h2 class="list-title">Todos los artículos</h2>
+    {{- end }}
+    <ul class="post-list">
+      {{- range $rest }}
+      <li>
+        <a href="{{ .RelPermalink }}">
+          <h2>{{ .Title }}</h2>
+          <p><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time> · {{ .ReadingTime }} min de lectura</p>
+        </a>
+      </li>
+      {{- end }}
+    </ul>
+  </div>
+</section>
+{{ end }}

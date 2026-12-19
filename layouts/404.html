@@ -1,8 +1,13 @@
 {{ define "main" }}
-  <div class="post">
-    <h1 class="post-title">404 — {{ $.Site.Params.missingContentMessage | default "Page not found..." }}</h1>
-    <div class="post-content">
-      <a href="{{ "/" | absURL }}">←&nbsp;{{ $.Site.Params.missingBackButtonLabel | default "Back to home page" }}</a>
+<section class="section notfound">
+  <div class="container">
+    <p class="eyebrow">Error 404</p>
+    <h1><code>Empty set (0.00 sec)</code></h1>
+    <p class="lead">La página que buscas no existe o ha cambiado de sitio.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="/">Ir al inicio</a>
+      <a class="btn btn-ghost" href="/blog/">Ver artículos</a>
     </div>
   </div>
+</section>
 {{ end }}
