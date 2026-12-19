@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="{{ site.Language.Locale }}" data-u="{{ site.Params.email_user }}" data-d="{{ site.Params.email_domain }}" data-s="{{ site.Home.Params.contact.subject }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {{ partial "seo.html" . }}
+  <meta name="theme-color" content="#0f3e5d">
+  <link rel="icon" href="{{ "favicon.png" | relURL }}" type="image/png">
+  <link rel="apple-touch-icon" href="{{ "favicon.png" | relURL }}">
+  {{- with site.Home.OutputFormats.Get "rss" }}
+  <link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ site.Title }}">
+  {{- end }}
+  {{- $css := resources.Get "css/main.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+  {{- if .HasShortcode "mathjax" }}
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+  {{- end }}
+</head>
+<body>
+  {{ partial "header.html" . }}
+  <main id="main">
+    {{ block "main" . }}{{ end }}
+  </main>
+  {{ partial "footer.html" . }}
+  <script>
+    (function () {
+      var r = document.documentElement, a = r.dataset.u + '@' + r.dataset.d, s = r.dataset.s;
+      document.querySelectorAll('[data-mail]').forEach(function (e) {
+        e.href = 'mailto:' + a + (s ? '?subject=' + encodeURIComponent(s) : '');
+        if (e.hasAttribute('data-mail-text')) e.textContent = a;
+      });
+    })();
+    (function () {
+      var b = document.querySelector('.nav-toggle'), h = document.querySelector('.site-header');
+      if (!b) return;
+      b.addEventListener('click', function () {
+        var open = h.classList.toggle('is-open');
+        b.setAttribute('aria-expanded', open);
+      });
+      document.querySelectorAll('.site-nav a').forEach(function (a) {
+        a.addEventListener('click', function () { h.classList.remove('is-open'); b.setAttribute('aria-expanded', false); });
+      });
+    })();
+    (function () {
+      if (!navigator.clipboard) return;
+      document.querySelectorAll('.prose .highlight').forEach(function (h) {
+        var code = h.querySelector('pre code');
+        if (!code) return;
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'copy-code';
+        b.textContent = 'Copiar';
+        b.addEventListener('click', function () {
+          navigator.clipboard.writeText(code.innerText).then(function () {
+            b.textContent = 'Copiado';
+            setTimeout(function () { b.textContent = 'Copiar'; }, 1500);
+          });
+        });
+        h.appendChild(b);
+      });
+    })();
+  </script>
+</body>
+</html>

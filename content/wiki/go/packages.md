@@ -16,9 +16,9 @@ Repasemos dos conceptos que pueden malinterpretarse:
 
 ---
 
-Anteriormente, vimos como [importar paquetes estándar](https://nicola.strappazzon.me/wiki/go/import/), ahora vamos a ver como crear un paquete dentro de nuestro módulo para organizar mejor el código y cómo usar paquetes de terceros que están en otro repositorio.
+Anteriormente, vimos como [importar paquetes estándar](/wiki/go/import/), ahora vamos a ver como crear un paquete dentro de nuestro módulo para organizar mejor el código y cómo usar paquetes de terceros que están en otro repositorio.
 
-En Go permite empaquetar código en un paquete (dentro de un directorio del módulo) y usarlo en otras partes, como una librería. Basandonos en el [módulo anterior](https://nicola.strappazzon.me/wiki/go/module/) creamos un directorio llamado `time` y dentro de el un archivo llamado `main.go`, el archivo principal del paquete se suele llamarse `main.go`.
+En Go permite empaquetar código en un paquete (dentro de un directorio del módulo) y usarlo en otras partes, como una librería. Basandonos en el [módulo anterior](/wiki/go/module/) creamos un directorio llamado `time` y dentro de el un archivo llamado `main.go`, el archivo principal del paquete se suele llamarse `main.go`.
 
 ```text
 .

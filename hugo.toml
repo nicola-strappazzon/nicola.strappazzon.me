@@ -1,44 +1,95 @@
-baseURL = 'https://nicola.strappazzon.me/'
-title = 'Nicola Strappazzon'
+baseURL = "https://nicola.strappazzon.me/"
+title = "Nicola Strappazzon"
+defaultContentLanguage = "es"
+disableKinds = ["taxonomy", "term"]
+enableRobotsTXT = true
 
-[menu]
-  [[menu.main]]
-    name = "Electrónica"
-    url = "/electronic/"
+[params]
+  # El correo se monta con JavaScript para evitar robots de spam: nunca aparece completo en el HTML.
+  email_user = "nicola"
+  email_domain = "strappazzon.me"
+  author = "Nicola Strappazzon"
+  linkedin = "https://www.linkedin.com/in/nicola-strappazzon-carotenuto/"
+  github = "https://github.com/nicola-strappazzon"
+
+[languages]
+  [languages.es]
+    label = "Español"
+    locale = "es-ES"
     weight = 1
 
-  [[menu.main]]
-    name = "Wiki"
-    url = "/wiki/"
-    weight = 2
+# Menú principal.
+[[menus.main]]
+  name = "Lo que hago"
+  url = "/#que-hago"
+  weight = 1
+[[menus.main]]
+  name = "Sobre mí"
+  url = "/#trayectoria"
+  weight = 2
+[[menus.main]]
+  name = "Proyectos"
+  url = "/#proyectos"
+  weight = 3
+[[menus.main]]
+  name = "Artículos"
+  url = "/blog/"
+  weight = 4
+[[menus.main]]
+  name = "Diccionario"
+  url = "/diccionary/"
+  weight = 5
+[[menus.main]]
+  name = "Hobbies"
+  identifier = "hobbies"
+  url = "/#hobbies"
+  weight = 6
+[[menus.main]]
+  name = "Wiki"
+  url = "/wiki/"
+  parent = "hobbies"
+  weight = 1
+[[menus.main]]
+  name = "Electrónica"
+  url = "/hobby/electronic/"
+  parent = "hobbies"
+  weight = 2
+[[menus.main]]
+  name = "Cultura"
+  url = "/cultura/"
+  parent = "hobbies"
+  weight = 3
 
-  [[menu.main]]
-    name = "Cultura"
-    url = "/cultura/"
-    weight = 3
-
-  [[menu.main]]
-    name = "Diccionario"
-    url = "/diccionary/"
-    weight = 4
-
-  [[menu.main]]
-    name = "Acerca de mí"
-    url = "/about/"
-    weight = 5
-
-[markup.goldmark.parser.attribute]
-	block = true
-[markup.goldmark.renderer]
-  unsafe = true
-[markup.tableOfContents]
-  startLevel = 2
-  endLevel = 4
-  ordered = false
-[markup.highlight]
-  lineNos = true
-  style = "solarized-dark"
-  lineNumbersInTable = true
+# Menú secundario (pie de página): notas y hobbies.
+[[menus.more]]
+  name = "Wiki"
+  url = "/wiki/"
+  weight = 1
+[[menus.more]]
+  name = "Electrónica"
+  url = "/hobby/electronic/"
+  weight = 3
+[[menus.more]]
+  name = "Cultura"
+  url = "/cultura/"
+  weight = 4
 
 [outputs]
-  home = ['html', 'rss']
+  home = ["html", "rss"]
+  section = ["html"]
+
+[markup]
+  [markup.goldmark.parser.attribute]
+    block = true
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 4
+    ordered = false
+  [markup.highlight]
+    style = "gruvbox"
+    noClasses = true
+
+[minify]
+  minifyOutput = true
