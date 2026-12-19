@@ -1,0 +1,27 @@
+{{ define "main" }}
+{{- $toc := partial "toc.html" . | strings.TrimSpace -}}
+<article>
+  <header class="page-head page-head-doc">
+    <div class="container">
+      {{ partial "breadcrumbs.html" . }}
+      <h1>{{ .Title }}</h1>
+      {{- with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+    </div>
+  </header>
+  <div class="container doc{{ if not $toc }} doc-full{{ end }}">
+    <div class="prose">
+      {{ .Content }}
+      {{- with .Pages }}
+      <ul class="child-list">
+        {{- range . }}
+        <li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Description }}<span>{{ . }}</span>{{ end }}</li>
+        {{- end }}
+      </ul>
+      {{- end }}
+    </div>
+    {{- with $toc }}
+    <aside class="doc-aside doc-aside-top">{{ . | safeHTML }}</aside>
+    {{- end }}
+  </div>
+</article>
+{{ end }}

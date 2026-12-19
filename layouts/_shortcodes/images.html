@@ -1,0 +1,7 @@
+{{- $params := .Inner | transform.Unmarshal -}}
+{{- $footer := $params.footer | default slice -}}
+<div class="gallery">
+{{- range $i, $f := $params.files }}
+<figure><img src="{{ $f }}" alt="{{ index $footer $i | default "" | plainify }}" loading="lazy">{{ with index $footer $i }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>
+{{- end }}
+</div>

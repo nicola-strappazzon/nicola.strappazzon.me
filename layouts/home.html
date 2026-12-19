@@ -1,0 +1,236 @@
+{{ define "main" }}
+{{- $p := .Params -}}
+{{- $mailto := partial "mailto.html" . | strings.TrimSpace -}}
+
+<section class="hero">
+  <div class="container hero-grid hero-personal">
+    <div class="hero-copy">
+      <p class="eyebrow">{{ $p.hero.eyebrow }}</p>
+      <h1>{{ $p.hero.title }}</h1>
+      <p class="lead">{{ $p.hero.lead }}</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#que-hago">{{ $p.hero.primary }} {{ partial "icon.html" "arrow" }}</a>
+        <a class="btn btn-ghost" href="#consultoria">{{ $p.hero.secondary }}</a>
+      </div>
+    </div>
+    <figure class="hero-photo">
+      <img src="{{ "nicola-strappazzon.jpg" | relURL }}" width="460" height="460" alt="{{ $p.hero.photo_alt }}">
+    </figure>
+  </div>
+</section>
+
+{{- with hugo.Data.clients }}
+<section class="clients" aria-label="{{ $p.clients.title }}">
+  <div class="container clients-inner">
+    <p class="clients-title">{{ $p.clients.title }}</p>
+    <ul class="clients-list">
+      {{- range . }}
+      <li>
+        {{- $inner := cond (ne .logo "") (printf `<img src="%s" alt="%s" loading="lazy">` (printf "clients/%s" .logo | relURL) .name) (printf `<span>%s</span>` .name) }}
+        {{- if .url }}<a href="{{ .url }}" rel="noopener" target="_blank">{{ $inner | safeHTML }}</a>{{ else }}{{ $inner | safeHTML }}{{ end }}
+      </li>
+      {{- end }}
+    </ul>
+  </div>
+</section>
+{{- end }}
+
+<section class="section section-alt" id="que-hago">
+  <div class="container">
+    <header class="section-head">
+      <p class="eyebrow">{{ $p.tech.eyebrow }}</p>
+      <h2>{{ $p.tech.title }}</h2>
+      <p class="lead">{{ $p.tech.lead }}</p>
+    </header>
+    {{- with $p.tech.principle }}
+    <p class="tech-principle">{{ . }}</p>
+    {{- end }}
+    {{- with $p.tech.points }}
+    <ul class="checks checks-2">{{ range . }}<li>{{ partial "icon.html" "check" }}{{ . }}</li>{{ end }}</ul>
+    {{- end }}
+    <div class="tech-grid">
+      {{- range $p.tech.items }}
+      <div class="tech tech-featured">
+        <h3>{{ .name }}</h3>
+        <p>{{ .detail }}</p>
+      </div>
+      {{- end }}
+    </div>
+    <p class="tech-also-line">{{ $p.tech.also }}</p>
+  </div>
+</section>
+
+<section class="section" id="resultados">
+  <div class="container">
+    <header class="section-head">
+      <p class="eyebrow">{{ $p.cases.eyebrow }}</p>
+      <h2>{{ $p.cases.title }}</h2>
+      <p class="lead">{{ $p.cases.lead }}</p>
+    </header>
+    <div class="grid grid-3">
+      {{- range $p.cases.items }}
+      <article class="case">
+        <p class="case-metric">{{ .metric }}<span>{{ .label }}</span></p>
+        <h3>{{ .sector }}</h3>
+        <dl class="case-story">
+          <dt>{{ $p.cases.challenge_label }}</dt><dd>{{ .challenge }}</dd>
+          <dt>{{ $p.cases.solution_label }}</dt><dd>{{ .solution }}</dd>
+        </dl>
+      </article>
+      {{- end }}
+    </div>
+  </div>
+</section>
+
+{{- with $p.career }}
+<section class="section section-alt" id="trayectoria">
+  <div class="container career">
+    <div>
+      <p class="eyebrow">{{ .eyebrow }}</p>
+      <h2>{{ .title }}</h2>
+      <p class="about-role">{{ .role }}</p>
+      {{- range .paragraphs }}
+      <p>{{ . }}</p>
+      {{- end }}
+      {{- with .motto }}
+      <blockquote class="about-motto">{{ . }}</blockquote>
+      {{- end }}
+      <p class="about-links">
+        {{- range .links }}
+        <a class="btn btn-ghost btn-sm" href="{{ index site.Params .key }}" rel="me noopener">{{ .label }} {{ partial "icon.html" "arrow" }}</a>
+        {{- end }}
+      </p>
+    </div>
+  </div>
+</section>
+{{- end }}
+
+{{- with $p.oss }}
+<section class="section" id="proyectos">
+  <div class="container">
+    <header class="section-head">
+      <p class="eyebrow">{{ .eyebrow }}</p>
+      <h2>{{ .title }}</h2>
+      <p class="lead">{{ .lead }}</p>
+    </header>
+    <div class="grid grid-3">
+      {{- range .items }}
+      <a class="oss" href="{{ .url }}" rel="noopener" target="_blank">
+        <h3><span class="oss-prompt">$</span> {{ .name }}</h3>
+        <p>{{ .text }}</p>
+        <span class="oss-link">{{ strings.TrimPrefix "https://" .url }} {{ partial "icon.html" "arrow" }}</span>
+      </a>
+      {{- end }}
+    </div>
+    <p class="oss-more"><a class="btn btn-ghost" href="{{ site.Params.github }}" rel="me noopener" target="_blank">{{ .more }} {{ partial "icon.html" "arrow" }}</a></p>
+  </div>
+</section>
+{{- end }}
+
+{{- with $p.posts }}
+{{- with site.GetPage "/blog" }}
+{{- $latest := first 3 .Pages.ByDate.Reverse }}
+<section class="section section-alt" id="articulos">
+  <div class="container">
+    <header class="section-head">
+      <p class="eyebrow">{{ $p.posts.eyebrow }}</p>
+      <h2>{{ $p.posts.title }}</h2>
+    </header>
+    <div class="grid grid-3">
+      {{- range $latest }}
+      <a class="featured-post" href="{{ .RelPermalink }}">
+        <h3>{{ .Title }}</h3>
+        {{- with .Description }}<p>{{ . }}</p>{{ end }}
+        <span class="post-meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time> · {{ .ReadingTime }} min</span>
+      </a>
+      {{- end }}
+    </div>
+    <p class="oss-more"><a class="btn btn-ghost" href="{{ .RelPermalink }}">{{ $p.posts.more }} {{ partial "icon.html" "arrow" }}</a></p>
+  </div>
+</section>
+{{- end }}
+{{- end }}
+
+{{- with $p.consulting }}
+<section class="section section-consult" id="consultoria">
+  <div class="container">
+    <header class="section-head">
+      <p class="eyebrow">{{ .eyebrow }}</p>
+      <h2>{{ .title }}</h2>
+      <p class="lead">{{ .lead }}</p>
+    </header>
+    <div class="grid grid-2">
+      {{- range .services }}
+      <article class="service service-compact">
+        <div class="service-icon">{{ partial "icon.html" .icon }}</div>
+        <h3>{{ .title }}</h3>
+        <p>{{ .text }}</p>
+      </article>
+      {{- end }}
+    </div>
+    {{- with .principles }}
+    <h3 class="about-sub">{{ $p.consulting.principles_title }}</h3>
+    <div class="principles principles-4">
+      {{- range . }}
+      <div>
+        <h4>{{ .title }}</h4>
+        <p>{{ .text }}</p>
+      </div>
+      {{- end }}
+    </div>
+    {{- end }}
+  </div>
+</section>
+{{- end }}
+
+<section class="section section-tight" id="faq">
+  <div class="container faq-grid">
+    <header class="section-head">
+      <p class="eyebrow">{{ $p.faq.eyebrow }}</p>
+      <h2>{{ $p.faq.title }}</h2>
+    </header>
+    <div class="faq">
+      {{- range $p.faq.items }}
+      <details>
+        <summary>{{ .q }}</summary>
+        <p>{{ .a }}</p>
+      </details>
+      {{- end }}
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contacto">
+  <div class="container contact-box">
+    <div>
+      <h2>{{ $p.contact.title }}</h2>
+      <p>{{ $p.contact.text }}</p>
+      {{- with $p.contact.hint }}<p class="contact-hint">{{ . }}</p>{{ end }}
+    </div>
+    <div class="contact-actions">
+      <a class="btn btn-light" href="{{ $mailto }}" data-mail>{{ partial "icon.html" "mail" }} {{ $p.contact.button }}</a>
+      <a class="contact-email" href="{{ $mailto }}" data-mail data-mail-text>{{ partial "email-text.html" . }}</a>
+    </div>
+  </div>
+</section>
+
+{{- with $p.hobbies }}
+<section class="section section-alt" id="hobbies">
+  <div class="container">
+    <header class="section-head">
+      <p class="eyebrow">{{ .eyebrow }}</p>
+      <h2>{{ .title }}</h2>
+      <p class="lead">{{ .lead }}</p>
+    </header>
+    <div class="grid grid-3">
+      {{- range .items }}
+      <a class="oss" href="{{ .url | relURL }}">
+        <h3><span class="oss-prompt">~/</span>{{ .name }}</h3>
+        <p>{{ .text }}</p>
+      </a>
+      {{- end }}
+    </div>
+  </div>
+</section>
+{{- end }}
+{{ end }}

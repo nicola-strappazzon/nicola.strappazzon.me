@@ -1,0 +1,32 @@
+# Empresas con las que he trabajado (como empleado o como consultor), de la más reciente a la más antigua.
+# Fuente: CV (~/Documents/cv/main.tex). Zynap viene de la lista de clientes de consultoría.
+# Para mostrar el logo oficial, deja el archivo (SVG o PNG) en static/clients/
+# y pon su nombre en "logo". Sin logo, se muestra el nombre como texto.
+# Si "url" está vacío, se muestra el nombre sin enlace.
+- name: "Lighthouse"
+  url: "https://www.mylighthouse.com"
+  logo: ""
+- name: "The Hotels Network"
+  url: "https://thehotelsnetwork.com"
+  logo: ""
+- name: "Factorial"
+  url: "https://factorialhr.com"
+  logo: ""
+- name: "Zynap"
+  url: "https://zynap.com"
+  logo: ""
+- name: "OneClick"
+  url: "https://oneclick.es/es/"
+  logo: ""
+- name: "Zinio"
+  url: "https://www.zinio.com"
+  logo: ""
+- name: "Letgo"
+  url: "https://www.letgo.com/"
+  logo: ""
+- name: "Rakuten TV"
+  url: "https://www.rakuten.tv"
+  logo: ""
+- name: "Universidad Nueva Esparta"
+  url: "https://www.une.edu.ve"
+  logo: ""

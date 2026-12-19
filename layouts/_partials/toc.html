@@ -1,0 +1,6 @@
+{{- if and .Fragments.Headings (gt (len .Fragments.HeadingsMap) 2) }}
+<nav class="toc" aria-label="Índice">
+  <p class="toc-title">En esta página</p>
+  {{ .TableOfContents }}
+</nav>
+{{- end }}

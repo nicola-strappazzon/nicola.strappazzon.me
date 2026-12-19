@@ -1,0 +1,30 @@
+{{- $current := . -}}
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{{ site.Home.RelPermalink }}">
+      <span class="brand-mark" aria-hidden="true">ns</span><span>{{ site.Title }}</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav">
+      {{- range site.Menus.main }}
+      {{- if .HasChildren }}
+      {{- $active := false }}
+      {{- range .Children }}{{ if and $current.Section (strings.HasPrefix $current.RelPermalink .URL) }}{{ $active = true }}{{ end }}{{ end }}
+      <div class="nav-drop">
+        <a href="{{ .URL }}" class="nav-drop-label"{{ if $active }} aria-current="page"{{ end }} aria-haspopup="true">{{ .Name }} <span aria-hidden="true">▾</span></a>
+        <div class="nav-sub">
+          {{- range .Children }}
+          <a href="{{ .URL }}"{{ if and $current.Section (strings.HasPrefix $current.RelPermalink .URL) }} aria-current="page"{{ end }}>{{ .Name }}</a>
+          {{- end }}
+        </div>
+      </div>
+      {{- else }}
+      <a href="{{ .URL }}"{{ if and $current.Section (eq .URL (printf "/%s/" $current.Section)) }} aria-current="page"{{ end }}>{{ .Name }}</a>
+      {{- end }}
+      {{- end }}
+      <a class="btn btn-primary btn-sm" href="{{ site.Home.RelPermalink }}#consultoria">{{ site.Home.Params.cta_short }}</a>
+    </nav>
+  </div>
+</header>
