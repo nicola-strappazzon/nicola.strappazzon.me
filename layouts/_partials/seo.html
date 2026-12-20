@@ -29,23 +29,10 @@
 <meta name="twitter:description" content="{{ $desc }}">
 <meta name="twitter:image" content="{{ $img }}">
 {{- if .IsHome }}
-{{- $p := .Params }}
-{{- $serviceID := printf "%s#consultoria" $home }}
-{{- $offers := slice }}
-{{- range $p.consulting.services }}
-  {{- $offers = $offers | append (dict "@type" "Offer" "itemOffered" (dict "@type" "Service" "name" .title "description" .text "provider" (dict "@id" $serviceID))) }}
-{{- end }}
-{{- $faq := slice }}
-{{- range $p.faq.items }}
-  {{- $faq = $faq | append (dict "@type" "Question" "name" .q "acceptedAnswer" (dict "@type" "Answer" "text" .a)) }}
-{{- end }}
 {{- $person := dict "@type" "Person" "@id" $personID "name" site.Params.author "jobTitle" "Ingeniero de bases de datos" "image" ("nicola-strappazzon.jpg" | absURL) "url" $home "sameAs" (slice site.Params.linkedin site.Params.github) "knowsLanguage" (slice "es" "en" "it") "address" (dict "@type" "PostalAddress" "addressLocality" "Barcelona" "addressCountry" "ES") "knowsAbout" (slice "MySQL" "ProxySQL" "ClickHouse" "Apache Kafka" "Redpanda" "Percona Server" "MariaDB" "Amazon RDS" "Amazon Aurora" "PostgreSQL" "Elasticsearch" "Arquitectura de datos" "Escalado de bases de datos" "Streaming de datos" "Change Data Capture" "Analítica en tiempo real") }}
-{{- $service := dict "@type" "ProfessionalService" "@id" $serviceID "name" (printf "%s · Consultoría de bases de datos" site.Title) "url" $home "image" $img "description" $desc "areaServed" "Worldwide" "availableLanguage" (slice "es" "en" "it") "founder" (dict "@id" $personID) "hasOfferCatalog" (dict "@type" "OfferCatalog" "name" $p.consulting.title "itemListElement" $offers) }}
 {{- $graph := slice
   $person
-  $service
   (dict "@type" "WebSite" "@id" (printf "%s#website" $home) "url" $home "name" site.Title "inLanguage" site.Language.Lang "publisher" (dict "@id" $personID))
-  (dict "@type" "FAQPage" "mainEntity" $faq "inLanguage" site.Language.Lang)
 }}
 <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $graph | jsonify | safeJS }}</script>
 {{- end }}

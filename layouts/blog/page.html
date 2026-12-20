@@ -25,9 +25,13 @@
     <aside class="doc-aside">
       {{ partial "toc.html" . }}
       <div class="post-cta">
-        <h2>¿Tu base de datos necesita una revisión?</h2>
-        <p>Te ayudo a escalar y optimizar MySQL y ProxySQL. La primera conversación no tiene coste.</p>
-        <a class="btn" href="{{ $mailto }}" data-mail>Escríbeme {{ partial "icon.html" "arrow" }}</a>
+        <h2>Sobre el autor</h2>
+        <p>Soy Nicola, ingeniero de bases de datos con más de 20 años de experiencia en MySQL y ProxySQL. Si quieres comentar algo del artículo, escríbeme.</p>
+        <div class="post-cta-links">
+          <a class="btn" href="{{ site.Home.RelPermalink }}#trayectoria">Sobre mí</a>
+          <a href="{{ site.Params.linkedin }}" rel="me noopener">LinkedIn</a>
+          <a href="{{ $mailto }}" data-mail>Escríbeme</a>
+        </div>
       </div>
     </aside>
   </div>

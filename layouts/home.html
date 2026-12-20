@@ -10,7 +10,7 @@
       <p class="lead">{{ $p.hero.lead }}</p>
       <div class="actions">
         <a class="btn btn-primary" href="#que-hago">{{ $p.hero.primary }} {{ partial "icon.html" "arrow" }}</a>
-        <a class="btn btn-ghost" href="#consultoria">{{ $p.hero.secondary }}</a>
+        <a class="btn btn-ghost" href="#contacto">{{ $p.hero.secondary }}</a>
       </div>
     </div>
     <figure class="hero-photo">
@@ -150,25 +150,17 @@
 {{- end }}
 {{- end }}
 
-{{- with $p.consulting }}
-<section class="section section-consult" id="consultoria">
+{{- with $p.help }}
+<section class="section" id="colaborar">
   <div class="container">
     <header class="section-head">
       <p class="eyebrow">{{ .eyebrow }}</p>
       <h2>{{ .title }}</h2>
       <p class="lead">{{ .lead }}</p>
     </header>
-    <div class="grid grid-2">
-      {{- range .services }}
-      <article class="service service-compact">
-        <div class="service-icon">{{ partial "icon.html" .icon }}</div>
-        <h3>{{ .title }}</h3>
-        <p>{{ .text }}</p>
-      </article>
-      {{- end }}
-    </div>
+    <ul class="checks checks-2 help-topics">{{ range .topics }}<li>{{ partial "icon.html" "check" }}{{ . }}</li>{{ end }}</ul>
     {{- with .principles }}
-    <h3 class="about-sub">{{ $p.consulting.principles_title }}</h3>
+    <h3 class="about-sub">{{ $p.help.principles_title }}</h3>
     <div class="principles principles-4">
       {{- range . }}
       <div>
@@ -181,23 +173,6 @@
   </div>
 </section>
 {{- end }}
-
-<section class="section section-tight" id="faq">
-  <div class="container faq-grid">
-    <header class="section-head">
-      <p class="eyebrow">{{ $p.faq.eyebrow }}</p>
-      <h2>{{ $p.faq.title }}</h2>
-    </header>
-    <div class="faq">
-      {{- range $p.faq.items }}
-      <details>
-        <summary>{{ .q }}</summary>
-        <p>{{ .a }}</p>
-      </details>
-      {{- end }}
-    </div>
-  </div>
-</section>
 
 <section class="contact" id="contacto">
   <div class="container contact-box">

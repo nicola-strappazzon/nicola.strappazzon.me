@@ -1,16 +1,15 @@
 ---
 title: "Ingeniero de bases de datos"
-description: "Nicola Strappazzon, ingeniero de bases de datos con más de 20 años de experiencia, especializado en MySQL y ProxySQL: rendimiento, fiabilidad, escalado y arquitectura. Proyectos, artículos, hobbies y consultoría."
+description: "Nicola Strappazzon, ingeniero de bases de datos con más de 20 años de experiencia, especializado en MySQL y ProxySQL: rendimiento, fiabilidad, escalado y arquitectura. Proyectos, artículos y hobbies."
 aliases: ["/about/"]
 
-cta_short: "Consultoría"
 
 hero:
   eyebrow: "Ingeniero de bases de datos · Barcelona"
   title: "Hola, soy Nicola. Llevo más de 20 años haciendo que las bases de datos aguanten."
-  lead: "Mi especialidad es MySQL y ProxySQL en sistemas con mucho tráfico: rendimiento, fiabilidad, escalado y arquitectura. Aquí cuento lo que hago, lo que he construido y lo que me gusta. Y si necesitas ayuda con todo lo anterior, también hago consultoría."
+  lead: "Mi especialidad es MySQL y ProxySQL en sistemas con mucho tráfico: rendimiento, fiabilidad, escalado y arquitectura. Aquí cuento lo que hago, lo que he construido y lo que me gusta. Si crees que puedo encajar en tu equipo o ayudarte con un proyecto, escríbeme."
   primary: "Lo que hago"
-  secondary: "Consultoría"
+  secondary: "Contacto"
   photo_alt: "Foto de Nicola Strappazzon"
 
 clients:
@@ -82,43 +81,28 @@ posts:
   title: "Lo último que he escrito"
   more: "Ver todos los artículos"
 
-consulting:
-  eyebrow: "Consultoría"
-  title: "¿Necesitas ayuda con tu base de datos?"
-  lead: "Además de mi trabajo, acepto algunos proyectos de consultoría a la vez."
-  services:
-    - { icon: "ha", title: "Escalado y arquitectura de datos", text: "Réplicas, particionado y sharding, ProxySQL, alta disponibilidad y separar una base de datos monolítica cuando ya no da más." }
-    - { icon: "stream", title: "Datos en tiempo real", text: "Sacar la analítica de la base de datos transaccional con Kafka o Redpanda, captura de cambios (CDC) desde MySQL y ClickHouse." }
-    - { icon: "speed", title: "Rendimiento y costes", text: "Consultas lentas, índices, tuning del motor y dimensionado de instancias, midiendo antes y después de cada cambio." }
-    - { icon: "audit", title: "Auditoría y buenas prácticas", text: "Configuración, modelo de datos, seguridad, backups y replicación, con un informe priorizado y un plan de acción." }
-    - { icon: "code", title: "IA y bases de datos, con criterio", text: "Reviso esquemas, consultas y migraciones generados por IA, y diseño accesos seguros y auditables para agentes conectados por MCP." }
+help:
+  eyebrow: "Colaborar"
+  title: "Cómo puedo ayudarte"
+  lead: "Ya sea dentro de un equipo o en un proyecto concreto, estos son los temas en los que más puedo aportar."
+  topics:
+    - "Escalado y arquitectura: réplicas, particionado, sharding, ProxySQL y alta disponibilidad"
+    - "Datos en tiempo real: sacar la analítica de la base de datos transaccional con Kafka y ClickHouse"
+    - "Rendimiento y costes: consultas, índices, tuning del motor y dimensionado, midiendo antes y después"
+    - "Auditoría y buenas prácticas: configuración, modelo de datos, seguridad, backups y replicación"
+    - "IA y bases de datos: revisar lo que genera la IA y diseñar accesos seguros para agentes"
   principles_title: "Cómo trabajo"
   principles:
     - { title: "Cambios sin parar el negocio", text: "Priorizo operaciones online y un plan de vuelta atrás para cada intervención." }
-    - { title: "Sin dependencias", text: "Documento y explico cada cambio. Tu equipo entiende su base de datos y no depende de mí." }
-    - { title: "Confidencialidad", text: "Accesos mínimos, auditables y bajo acuerdo de confidencialidad (NDA) si lo necesitas." }
-    - { title: "Uno más del equipo", text: "Me integro en tu Slack, tus repositorios y tu forma de trabajar, en español, inglés o italiano." }
-
-faq:
-  eyebrow: "Consultoría"
-  title: "Lo que suelen preguntarme"
-  items:
-    - { q: "¿Cómo empezamos?", a: "Con una llamada de 30 minutos, sin coste, para entender tu sistema, tus problemas y tus objetivos. Después analizo métricas, configuración y consultas reales, te propongo cambios priorizados por impacto y riesgo, los aplicamos juntos de forma segura y mido el resultado. Todo queda documentado para tu equipo." }
-    - { q: "¿Cuánto cuesta?", a: "Depende del alcance, y lo acordamos en la primera reunión, en cuanto entiendo qué necesitas. Las auditorías y los proyectos concretos van a precio cerrado." }
-    - { q: "¿Trabajas solo? ¿Qué pasa si no estás disponible?", a: "Sí, trabajo por mi cuenta, y eso significa que hablas siempre con quien hace el trabajo. Para que no dependas de mí, todo queda documentado en tus repositorios y tu equipo conoce cada cambio. Las ausencias se avisan con antelación y la cobertura del soporte queda pactada en el contrato." }
-    - { q: "¿Cuál es tu disponibilidad?", a: "Acepto un número limitado de proyectos a la vez, para dedicar a cada uno la atención que necesita. El alcance, los plazos y las franjas de trabajo se acuerdan desde el principio, y las reuniones con tu equipo se programan con antelación. No ofrezco guardias 24/7 ni atiendo urgencias sin un acuerdo previo." }
-    - { q: "¿Necesitas acceso a nuestros servidores? ¿Cómo lo gestionas?", a: "Sí, pero siempre por los canales que tú controlas: la seguridad es lo primero. Lo habitual es que me des acceso a un equipo o escritorio virtual de tu empresa, con tu inicio de sesión corporativo (SSO y doble factor), desde el que llego a la base de datos por AWS Systems Manager (SSM), Azure Bastion o tu VPN. Nada de puertos abiertos ni contraseñas compartidas: siempre con un usuario nominal que tu equipo puede auditar y revocar en cualquier momento. Para auditar y analizar me basta con permisos de solo lectura. Si hay que intervenir, pido permisos temporales y limitados a esa tarea, con tu autorización, y cada cambio queda planificado, documentado y registrado. Si tu política lo requiere, también puedo trabajar solo con métricas, logs y salidas que tu equipo me comparta." }
-    - { q: "¿Dónde puede estar alojada nuestra base de datos?", a: "En cualquier sitio: Amazon Web Services (RDS, Aurora, EC2), Microsoft Azure, servidores dedicados o tu propio centro de datos, con o sin Kubernetes." }
-    - { q: "¿Qué bases de datos soportas?", a: "Mi núcleo es MySQL (incluidos Percona Server, MariaDB, RDS y Aurora) junto con ProxySQL. Para analítica y datos en tiempo real trabajo con Kafka y ClickHouse. Además, tengo experiencia en producción con PostgreSQL y Elasticsearch." }
-    - { q: "¿Usas IA con los datos de nuestra empresa?", a: "Solo si me lo autorizas y en las condiciones que acordemos. Lo más habitual es que la empresa me dé acceso a sus propias herramientas de IA corporativas, por ejemplo su cuenta de Claude para empresas: así los datos se quedan dentro de sus contratos y políticas de privacidad, y no en cuentas externas. Trabajo con métricas, logs y estructuras siempre que es posible, nunca envío datos sensibles a servicios externos sin tu permiso y toda conclusión la reviso yo." }
-    - { q: "¿Puedes ayudarnos a optimizar los costes de infraestructura?", a: "Sí. Reviso consultas, índices, configuración y dimensionado para que la infraestructura se ajuste a la carga real. Según el caso, eso supone ahorrar o invertir mejor para crecer sin sobresaltos." }
+    - { title: "Sin dependencias", text: "Documento y explico cada cambio, para que el equipo entienda su base de datos." }
+    - { title: "Seguridad primero", text: "Solo lectura para analizar; permisos temporales y limitados para intervenir. Cada cambio, documentado y registrado." }
+    - { title: "IA con criterio", text: "Solo con herramientas autorizadas por la empresa, sin enviar datos sensibles fuera y revisando cada conclusión." }
 
 contact:
-  title: "Hablemos de tu base de datos"
-  text: "Cuéntame qué está pasando y te responderé con los siguientes pasos."
-  hint: "Para ir al grano, incluye: versión de MySQL, dónde está alojada (RDS, Aurora, servidor propio…), el síntoma y desde cuándo ocurre."
+  title: "¿Hablamos?"
+  text: "Una oferta, un proyecto o una duda sobre bases de datos: escríbeme y te respondo."
   button: "Escríbeme"
-  subject: "Consulta sobre consultoría de bases de datos"
+  subject: "Contacto desde nicola.strappazzon.me"
 
 hobbies:
   eyebrow: "Fuera del trabajo"
