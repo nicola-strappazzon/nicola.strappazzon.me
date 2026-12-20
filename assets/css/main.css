@@ -1,24 +1,24 @@
 /* Tema original del sitio: fondo oscuro (paleta gruvbox), todo en monoespaciada,
    bordes rectos y azul como acento. Sin degradados ni sombras. */
 :root {
-  --bg: #1d2021;
-  --surface: #282828;
-  --bg-alt: #232526;
-  --ink: #fbf1c7;
-  --text: #ebdbb2;
-  --muted: #a89984;
-  --line: #3c3836;
-  --line-strong: #504945;
-  --accent: #2f6fcf;
-  --accent-2: #4a86e0;
-  --accent-soft: #1b2433;
-  --mark: #2f6fcf;
-  --accent-text: #5b93e6;
-  --accent-text-2: #8ab4f0;
-  --warm: #fe8019;
-  --ok: #b8bb26;
-  --warn: #fabd2f;
-  --bad: #fb4934;
+  --bg: #1a1b26;
+  --surface: #24283b;
+  --bg-alt: #1f2335;
+  --ink: #c0caf5;
+  --text: #a9b1d6;
+  --muted: #8c95c2;
+  --line: #2f3549;
+  --line-strong: #3b4261;
+  --accent: #3d59a1;
+  --accent-2: #4a6bbf;
+  --accent-soft: #1f2a48;
+  --mark: #3d59a1;
+  --accent-text: #7aa2f7;
+  --accent-text-2: #7dcfff;
+  --warm: #ff9e64;
+  --ok: #9ece6a;
+  --warn: #e0af68;
+  --bad: #f7768e;
   --radius: 0;
   --mono: "Fira Mono", Monaco, Consolas, "Ubuntu Mono", ui-monospace, Menlo, monospace;
   --sans: var(--mono);
@@ -310,9 +310,9 @@ code { font-family: var(--mono); font-size: .88em; }
 .prose blockquote .title { display: flex; align-items: center; gap: 8px; margin: 0 0 6px; font-family: var(--mono); font-weight: 700; }
 .prose blockquote .title svg { display: inline-block; fill: currentColor; }
 .prose blockquote p:last-child { margin-bottom: 0; }
-.prose blockquote.note { border-left-color: #83a598; } .prose blockquote.note .title { color: #83a598; }
+.prose blockquote.note { border-left-color: #7dcfff; } .prose blockquote.note .title { color: #7dcfff; }
 .prose blockquote.tip { border-left-color: var(--ok); } .prose blockquote.tip .title { color: var(--ok); }
-.prose blockquote.important { border-left-color: #d3869b; } .prose blockquote.important .title { color: #d3869b; }
+.prose blockquote.important { border-left-color: #bb9af7; } .prose blockquote.important .title { color: #bb9af7; }
 .prose blockquote.caution { border-left-color: var(--bad); } .prose blockquote.caution .title { color: var(--bad); }
 .prose blockquote.warning { border-left-color: var(--warn); } .prose blockquote.warning .title { color: var(--warn); }
 
