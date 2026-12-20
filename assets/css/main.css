@@ -346,7 +346,7 @@ code { font-family: var(--mono); font-size: .88em; }
   .hero h1 { max-width: 20ch; }
   .hero-card { max-width: 560px; }
   .grid-3, .grid-4, .principles-4 { grid-template-columns: repeat(2, 1fr); }
-  .hero-photo { justify-self: start; max-width: 260px; order: -1; }
+  .hero-photo { display: none; }
   .contact-box { flex-direction: column; align-items: flex-start; }
   .contact-actions { align-items: flex-start; }
   .doc { grid-template-columns: 1fr; }
