@@ -8,6 +8,9 @@
       <p class="eyebrow">{{ $p.hero.eyebrow }}</p>
       <h1>{{ $p.hero.title }}</h1>
       <p class="lead">{{ $p.hero.lead }}</p>
+      {{- with $p.hero.tags }}
+      <ul class="hero-tags" aria-label="Tecnologías">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
+      {{- end }}
       <div class="actions">
         <a class="btn btn-primary" href="#que-hago">{{ $p.hero.primary }} {{ partial "icon.html" "arrow" }}</a>
         <a class="btn btn-ghost" href="#contacto">{{ $p.hero.secondary }}</a>
