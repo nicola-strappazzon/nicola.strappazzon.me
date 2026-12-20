@@ -7,7 +7,8 @@ aliases: ["/about/"]
 hero:
   eyebrow: "Ingeniero de bases de datos · Barcelona"
   title: "Hola, soy Nicola. Llevo más de 20 años haciendo que las bases de datos aguanten."
-  lead: "Mi especialidad es MySQL y ProxySQL en sistemas con mucho tráfico: rendimiento, fiabilidad, escalado y arquitectura. Aquí cuento lo que hago, lo que he construido y lo que me gusta. Si crees que puedo encajar en tu equipo o ayudarte con un proyecto, escríbeme."
+  lead: "Me especializo en bases de datos open source en sistemas con mucho tráfico. No me quedo en la base de datos: miro cómo la usa todo el sistema y, si hace falta, cambio la arquitectura para que sea rápida, fiable y pueda crecer. Aquí cuento lo que hago, lo que he construido y lo que me gusta. Si crees que puedo encajar en tu equipo o ayudarte con un proyecto, escríbeme."
+  tags: ["MySQL", "ProxySQL", "ClickHouse", "AWS", "Go"]
   primary: "Lo que hago"
   secondary: "Contacto"
   photo_alt: "Foto de Nicola Strappazzon"
@@ -18,13 +19,13 @@ clients:
 tech:
   eyebrow: "Lo que hago"
   title: "Rendimiento, fiabilidad y arquitectura"
-  lead: "MySQL y ProxySQL son mi núcleo y donde más profundo llego. Y cuando la analítica ya no cabe en MySQL, la llevo a Kafka y ClickHouse: una combinación que escala muy bien."
+  lead: "MySQL y ProxySQL son mi núcleo y donde más profundo llego. Y cuando la analítica ya no cabe en MySQL, llevo los datos a ClickHouse con Kafka o Redpanda: juntos forman una combinación que escala muy bien."
   principle: "No hay una arquitectura que sirva para todo: depende del modelo de negocio y del problema a resolver. Por eso primero entiendo qué necesitas y solo después elijo la tecnología."
   points:
     - "Rendimiento: consultas, índices, motor y sistema operativo"
     - "Fiabilidad: alta disponibilidad, backups, observabilidad y migraciones sin parar el servicio"
     - "Escalado: réplicas, particionado, sharding y dividir bases de datos que ya no pueden crecer"
-    - "Arquitectura: el diseño de datos adecuado para cada problema, incluida la analítica en tiempo real"
+    - "Arquitectura: ir más allá de la base de datos (cómo la usa la aplicación, qué datos van a dónde) y rediseñar cuando el problema no se arregla con tuning"
   items:
     - { name: "MySQL", detail: "Hasta 8.4 LTS, Percona Server, MariaDB, Amazon RDS y Aurora" }
     - { name: "ProxySQL", detail: "Balanceo, enrutado lectura/escritura, failover y caché de consultas" }
@@ -54,7 +55,7 @@ career:
   role: "Ingeniero de bases de datos y arquitectura de datos"
   paragraphs:
     - "Soy licenciado en Computación y llevo más de 20 años dedicado a las bases de datos: empecé como desarrollador y he sido DBA, Database Reliability Engineer y responsable técnico de datos en empresas con mucho tráfico y grandes volúmenes de datos, en la nube y en servidores dedicados."
-    - "He diseñado arquitecturas de datos en tiempo real para grandes volúmenes de eventos, he ayudado a dividir bases de datos que ya no podían crecer más y he coordinado equipos de ingeniería y administración de bases de datos."
+    - "Soy de los DBA que no se quedan en la base de datos: cuando el problema está en cómo se usa, trabajo con los equipos de desarrollo para cambiar la arquitectura. He diseñado arquitecturas de datos en tiempo real para grandes volúmenes de eventos, he ayudado a dividir bases de datos que ya no podían crecer más y he coordinado equipos de ingeniería y administración de bases de datos."
     - "Escribo sobre bases de datos desde 2010. Cuando no estoy con MySQL, probablemente estoy programando en Go o montando algún circuito de electrónica."
   motto: "Los problemas se resuelven desde su origen. Y el origen, casi siempre, son los datos: si alimentas un sistema con basura, obtendrás basura."
   links:
