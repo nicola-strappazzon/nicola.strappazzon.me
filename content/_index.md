@@ -75,7 +75,6 @@ oss:
   more: "Ver todas en GitHub"
   items:
     - { name: "mysql-chunker", url: "https://github.com/nicola-strappazzon/mysql-chunker", text: "Modifica o borra grandes volúmenes de datos por lotes, con pausas entre ellos, sin bloquear la tabla ni disparar el retraso de las réplicas." }
-    - { name: "skeely", url: "https://github.com/debeando/skeely", text: "Linter de esquemas para MySQL: detecta errores comunes en el modelo de datos durante la revisión de migraciones, antes de que lleguen a producción." }
     - { name: "conduit", url: "https://github.com/nicola-strappazzon/conduit", text: "Acceso a bases de datos privadas mediante túneles de AWS SSM o Azure Bastion, sin puertos SSH públicos ni claves que gestionar." }
     - { name: "dacfy", url: "https://github.com/nicola-strappazzon/dacfy", text: "Data as Code para ClickHouse: bases de datos, tablas y vistas materializadas, con su carga y backfill, definidas en un YAML y desplegadas en un paso." }
     - { name: "go-tinybird", url: "https://github.com/the-hotels-network/go-tinybird", text: "Módulo de Go para la API de Tinybird: consultas en paralelo, envío de eventos, respuestas en JSON, NDJSON o CSV y mocks para los tests." }
