@@ -1,6 +1,6 @@
 ---
 title: "Ingeniero de bases de datos"
-description: "Nicola Strappazzon, ingeniero de bases de datos con más de 20 años de experiencia en MySQL, ProxySQL, Kafka y ClickHouse: escalado, arquitectura de datos y analítica en tiempo real. Proyectos, artículos, hobbies y consultoría."
+description: "Nicola Strappazzon, ingeniero de bases de datos con más de 20 años de experiencia, especializado en MySQL y ProxySQL: rendimiento, fiabilidad, escalado y arquitectura. Proyectos, artículos, hobbies y consultoría."
 aliases: ["/about/"]
 
 cta_short: "Consultoría"
@@ -8,7 +8,7 @@ cta_short: "Consultoría"
 hero:
   eyebrow: "Ingeniero de bases de datos · Barcelona"
   title: "Hola, soy Nicola. Llevo más de 20 años haciendo que las bases de datos aguanten."
-  lead: "Trabajo con MySQL, ProxySQL, Kafka y ClickHouse en sistemas con mucho tráfico: escalado, arquitectura de datos y analítica en tiempo real. Aquí cuento lo que hago, lo que he construido y lo que me gusta. Y si necesitas ayuda con todo lo anterior, también hago consultoría."
+  lead: "Mi especialidad es MySQL y ProxySQL en sistemas con mucho tráfico: rendimiento, fiabilidad, escalado y arquitectura. Aquí cuento lo que hago, lo que he construido y lo que me gusta. Y si necesitas ayuda con todo lo anterior, también hago consultoría."
   primary: "Lo que hago"
   secondary: "Consultoría"
   photo_alt: "Foto de Nicola Strappazzon"
@@ -18,42 +18,36 @@ clients:
 
 tech:
   eyebrow: "Lo que hago"
-  title: "Bases de datos que escalan"
+  title: "Rendimiento, fiabilidad y arquitectura"
   lead: "MySQL y ProxySQL son mi núcleo y donde más profundo llego. Y cuando la analítica ya no cabe en MySQL, la llevo a Kafka y ClickHouse: una combinación que escala muy bien."
   principle: "No hay una arquitectura que sirva para todo: depende del modelo de negocio y del problema a resolver. Por eso primero entiendo qué necesitas y solo después elijo la tecnología."
   points:
-    - "Escalado: réplicas, particionado, sharding y dividir bases de datos que ya no pueden crecer"
-    - "Arquitectura de datos en tiempo real con Kafka y ClickHouse"
     - "Rendimiento: consultas, índices, motor y sistema operativo"
     - "Fiabilidad: alta disponibilidad, backups, observabilidad y migraciones sin parar el servicio"
+    - "Escalado: réplicas, particionado, sharding y dividir bases de datos que ya no pueden crecer"
+    - "Arquitectura: el diseño de datos adecuado para cada problema, incluida la analítica en tiempo real"
   items:
     - { name: "MySQL", detail: "Hasta 8.4 LTS, Percona Server, MariaDB, Amazon RDS y Aurora" }
     - { name: "ProxySQL", detail: "Balanceo, enrutado lectura/escritura, failover y caché de consultas" }
-    - { name: "ClickHouse", detail: "Analítica en tiempo real, ingesta de millones de eventos y modelado de datos" }
-  also: "Para el streaming de datos trabajo con Kafka y Redpanda. También tengo experiencia en producción con PostgreSQL y Elasticsearch, en AWS, Azure, servidores dedicados o Kubernetes."
+    - { name: "ClickHouse", detail: "Analítica en tiempo real, ingesta de grandes volúmenes de eventos y modelado de datos" }
+  also: "Como complemento, para el streaming de datos trabajo con Kafka y Redpanda."
 
 cases:
-  eyebrow: "Resultados"
-  title: "Resultados medibles"
-  lead: "Resultados de proyectos que he liderado o en los que he participado a lo largo de mi carrera, tanto en equipos internos como de consultor. Por confidencialidad, no indico la empresa de cada caso."
-  challenge_label: "Reto"
-  solution_label: "Mi aportación"
+  eyebrow: "Experiencia"
+  title: "Algunos proyectos en los que he trabajado"
+  lead: "Proyectos de mi carrera que he liderado o en los que he participado, casi siempre en equipo. Por confidencialidad, no nombro la empresa."
+  challenge_label: "Situación"
+  solution_label: "Qué hice"
   items:
-    - metric: "10×"
-      label: "más rendimiento"
-      sector: "Plataforma educativa global"
+    - sector: "Plataforma educativa global"
       challenge: "Un servicio crítico, con miles de peticiones por segundo, se degradaba con cada pico de uso."
-      solution: "Localicé el cuello de botella en la base de datos y lideré la refactorización. Una actualización segura de servidores redujo además los costes un 25 %."
-    - metric: "−95 %"
-      label: "en costes de datos"
-      sector: "SaaS de analítica en tiempo real"
-      challenge: "Una infraestructura de datos cara y difícil de operar, con millones de eventos por segundo y procesos nocturnos que acumulaban retrasos."
-      solution: "Modernicé la infraestructura por iteraciones, sin parar el servicio. Los retrasos del procesamiento nocturno bajaron un 99 %."
-    - metric: "−50 %"
-      label: "en costes de infraestructura"
-      sector: "Distribución de contenido digital"
+      solution: "Con el equipo, localizamos el cuello de botella en la base de datos y lideré su refactorización. También planifiqué una actualización de servidores que redujo los costes alrededor de un 25 %."
+    - sector: "SaaS de analítica en tiempo real"
+      challenge: "Una infraestructura de datos cara y difícil de operar, con un volumen de eventos cada vez mayor en MySQL y procesos nocturnos que acumulaban retrasos."
+      solution: "Junto al equipo de datos, llevamos la analítica de MySQL a ClickHouse por iteraciones y sin parar el servicio. Los costes bajaron mucho y los procesos nocturnos dejaron de acumular retrasos."
+    - sector: "Distribución de contenido digital"
       challenge: "Bases de datos en servidores propios, costosas de mantener y sin visibilidad de lo que pasaba."
-      solution: "Migré la base de datos a la nube y monté un sistema de observabilidad. El esfuerzo de mantenimiento bajó un 30 %."
+      solution: "Migré la base de datos a la nube y monté un sistema de observabilidad. Los costes de infraestructura bajaron a la mitad y el mantenimiento se volvió más llevadero."
 
 career:
   eyebrow: "Quién soy"
@@ -61,7 +55,7 @@ career:
   role: "Ingeniero de bases de datos y arquitectura de datos"
   paragraphs:
     - "Soy licenciado en Computación y llevo más de 20 años dedicado a las bases de datos: empecé como desarrollador y he sido DBA, Database Reliability Engineer y responsable técnico de datos en empresas con mucho tráfico y grandes volúmenes de datos, en la nube y en servidores dedicados."
-    - "He diseñado arquitecturas de datos en tiempo real que procesan millones de eventos por segundo, he ayudado a dividir bases de datos que ya no podían crecer más y he coordinado equipos de ingeniería y administración de bases de datos."
+    - "He diseñado arquitecturas de datos en tiempo real para grandes volúmenes de eventos, he ayudado a dividir bases de datos que ya no podían crecer más y he coordinado equipos de ingeniería y administración de bases de datos."
     - "Escribo sobre bases de datos desde 2010. Cuando no estoy con MySQL, probablemente estoy programando en Go o montando algún circuito de electrónica."
   motto: "Los problemas se resuelven desde su origen. Y el origen, casi siempre, son los datos: si alimentas un sistema con basura, obtendrás basura."
   links:
@@ -113,7 +107,7 @@ faq:
     - { q: "¿Cuánto cuesta?", a: "Depende del alcance, y lo acordamos en la primera reunión, en cuanto entiendo qué necesitas. Las auditorías y los proyectos concretos van a precio cerrado." }
     - { q: "¿Trabajas solo? ¿Qué pasa si no estás disponible?", a: "Sí, trabajo por mi cuenta, y eso significa que hablas siempre con quien hace el trabajo. Para que no dependas de mí, todo queda documentado en tus repositorios y tu equipo conoce cada cambio. Las ausencias se avisan con antelación y la cobertura del soporte queda pactada en el contrato." }
     - { q: "¿Cuál es tu disponibilidad?", a: "Acepto un número limitado de proyectos a la vez, para dedicar a cada uno la atención que necesita. El alcance, los plazos y las franjas de trabajo se acuerdan desde el principio, y las reuniones con tu equipo se programan con antelación. No ofrezco guardias 24/7 ni atiendo urgencias sin un acuerdo previo." }
-    - { q: "¿Necesitas acceso a nuestros servidores? ¿Cómo lo gestionas?", a: "Sí, pero siempre por los canales que tú controlas: la seguridad es lo primero. Lo habitual es que me des acceso a un equipo o escritorio virtual de tu empresa, con tu inicio de sesión corporativo (SSO y doble factor), desde el que llego a la base de datos por AWS Systems Manager (SSM), Azure Bastion o tu VPN. Nada de puertos abiertos ni contraseñas compartidas: un usuario nominal, con permisos de lectura y escritura para la auditoría y el trabajo (o solo de lectura para un análisis inicial), que tu equipo puede auditar y revocar en cualquier momento. Si tu política lo requiere, también puedo trabajar solo con métricas, logs y salidas que tu equipo me comparta." }
+    - { q: "¿Necesitas acceso a nuestros servidores? ¿Cómo lo gestionas?", a: "Sí, pero siempre por los canales que tú controlas: la seguridad es lo primero. Lo habitual es que me des acceso a un equipo o escritorio virtual de tu empresa, con tu inicio de sesión corporativo (SSO y doble factor), desde el que llego a la base de datos por AWS Systems Manager (SSM), Azure Bastion o tu VPN. Nada de puertos abiertos ni contraseñas compartidas: siempre con un usuario nominal que tu equipo puede auditar y revocar en cualquier momento. Para auditar y analizar me basta con permisos de solo lectura. Si hay que intervenir, pido permisos temporales y limitados a esa tarea, con tu autorización, y cada cambio queda planificado, documentado y registrado. Si tu política lo requiere, también puedo trabajar solo con métricas, logs y salidas que tu equipo me comparta." }
     - { q: "¿Dónde puede estar alojada nuestra base de datos?", a: "En cualquier sitio: Amazon Web Services (RDS, Aurora, EC2), Microsoft Azure, servidores dedicados o tu propio centro de datos, con o sin Kubernetes." }
     - { q: "¿Qué bases de datos soportas?", a: "Mi núcleo es MySQL (incluidos Percona Server, MariaDB, RDS y Aurora) junto con ProxySQL. Para analítica y datos en tiempo real trabajo con Kafka y ClickHouse. Además, tengo experiencia en producción con PostgreSQL y Elasticsearch." }
     - { q: "¿Usas IA con los datos de nuestra empresa?", a: "Solo si me lo autorizas y en las condiciones que acordemos. Lo más habitual es que la empresa me dé acceso a sus propias herramientas de IA corporativas, por ejemplo su cuenta de Claude para empresas: así los datos se quedan dentro de sus contratos y políticas de privacidad, y no en cuentas externas. Trabajo con métricas, logs y estructuras siempre que es posible, nunca envío datos sensibles a servicios externos sin tu permiso y toda conclusión la reviso yo." }

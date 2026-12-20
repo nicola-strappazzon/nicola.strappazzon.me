@@ -70,7 +70,6 @@
     <div class="grid grid-3">
       {{- range $p.cases.items }}
       <article class="case">
-        <p class="case-metric">{{ .metric }}<span>{{ .label }}</span></p>
         <h3>{{ .sector }}</h3>
         <dl class="case-story">
           <dt>{{ $p.cases.challenge_label }}</dt><dd>{{ .challenge }}</dd>
