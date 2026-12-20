@@ -24,7 +24,6 @@
       <a href="{{ .URL }}"{{ if and $current.Section (eq .URL (printf "/%s/" $current.Section)) }} aria-current="page"{{ end }}>{{ .Name }}</a>
       {{- end }}
       {{- end }}
-      <a class="btn btn-primary btn-sm" href="{{ site.Home.RelPermalink }}#consultoria">{{ site.Home.Params.cta_short }}</a>
     </nav>
   </div>
 </header>
