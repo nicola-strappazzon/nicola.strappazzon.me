@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ site.Language.Locale }}" data-u="{{ site.Params.email_user }}" data-d="{{ site.Params.email_domain }}" data-s="{{ site.Home.Params.contact.subject }}">
+<html lang="{{ site.Language.Locale }}" data-s="{{ site.Home.Params.contact.subject }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -24,7 +24,11 @@
   {{ partial "footer.html" . }}
   <script>
     (function () {
-      var r = document.documentElement, a = r.dataset.u + '@' + r.dataset.d, s = r.dataset.s;
+      {{- $b := printf "%s@%s" site.Params.email_user site.Params.email_domain | base64Encode }}
+      {{- $parts := slice }}
+      {{- range $i := seq 0 3 (sub (len $b) 1) }}{{ $parts = $parts | append (substr $b $i 3) }}{{ end }}
+      var k = {{ collections.Reverse $parts | jsonify | safeJS }};
+      var r = document.documentElement, a = atob(k.slice().reverse().join('')), s = r.dataset.s;
       document.querySelectorAll('[data-mail]').forEach(function (e) {
         e.href = 'mailto:' + a + (s ? '?subject=' + encodeURIComponent(s) : '');
         if (e.hasAttribute('data-mail-text')) e.textContent = a;
