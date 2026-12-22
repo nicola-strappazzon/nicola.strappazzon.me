@@ -1,6 +1,6 @@
 +++
 title = 'Post Install'
-weight = 1
+weight = 2
 +++
 
 Es algo que hago luego de instalar el sistema operativo.

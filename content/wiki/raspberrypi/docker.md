@@ -1,6 +1,6 @@
 +++
 title = 'Docker'
-weight = 2
+weight = 3
 +++
 
 En el [sitio oficial](https://docs.docker.com/engine/install/debian/#set-up-the-repository) explica cómo instalarlo, igual dejo aquí todos los pasos a seguir:
