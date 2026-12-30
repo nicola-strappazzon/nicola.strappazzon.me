@@ -8,7 +8,7 @@ hero:
   eyebrow: "Ingeniero de bases de datos · Barcelona"
   title: "Hola, soy Nicola. Llevo más de 20 años haciendo que las bases de datos aguanten."
   lead: "Me especializo en bases de datos open source con sistemas de mucho tráfico. No me quedo en la base de datos: miro cómo la usa todo el sistema y, si hace falta un cambio en la arquitectura se trabaja para que sea rápida, fiable y pueda crecer. Aquí cuento lo que hago, lo que he construido y lo que me gusta. Si crees que puedo encajar en tu equipo o ayudarte con un proyecto, escríbeme."
-  tags: ["MySQL", "ProxySQL", "ClickHouse", "AWS", "Go"]
+  tags: ["MySQL", "MariaDB", "ProxySQL", "PostgreSQL", "ClickHouse", "AWS", "Go"]
   primary: "Lo que hago"
   secondary: "Contacto"
   photo_alt: "Foto de Nicola Strappazzon"
@@ -19,7 +19,7 @@ clients:
 tech:
   eyebrow: "Lo que hago"
   title: "Rendimiento, fiabilidad y arquitectura"
-  lead: "Los fork de MySQL y ProxySQL son mi fuerte. Y cuando la analítica no se sostiene con las transaccionales las llevo a ClickHouse con eventos: juntos forman una combinación que escala muy bien."
+  lead: "MySQL, MariaDB, PostgreSQL y ProxySQL son mi fuerte. Y cuando la analítica no se sostiene con las transaccionales las llevo a ClickHouse con eventos: juntos forman una combinación que escala muy bien."
   principle: "No hay una arquitectura que sirva para todo: depende del modelo de negocio y del problema a resolver. Por eso primero entiendo qué necesitas y luego la estrategia."
   points:
     - "Rendimiento: consultas, índices, modelo, motor y sistema operativo"
@@ -27,7 +27,7 @@ tech:
     - "Escalado: réplicas, particionado, sharding y dividir bases de datos que ya no pueden crecer"
     - "Arquitectura: ir más allá de la base de datos (cómo la usa la aplicación, qué datos van a dónde) y rediseñar cuando el problema no se arregla con tuning"
   items:
-    - { name: "MySQL", detail: "Hasta 8.4 LTS, Percona Server, MariaDB, Amazon RDS y Aurora" }
+    - { name: "MySQL, MariaDB, PostgreSQL", detail: "Toda la fuente de la verdad en una transaccional" }
     - { name: "ProxySQL", detail: "Balanceo, enrutado lectura/escritura, failover y caché de consultas" }
     - { name: "ClickHouse", detail: "Analítica en tiempo real, ingesta de grandes volúmenes de eventos y modelado de datos" }
   also: "Como complemento, para el streaming de datos trabajo con Kafka y Redpanda."
