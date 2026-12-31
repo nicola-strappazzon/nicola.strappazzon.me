@@ -40,7 +40,7 @@ enableRobotsTXT = true
   url = "/diccionary/"
   weight = 5
 [[menus.main]]
-  name = "Hobbies"
+  name = "Notas y hobbies"
   identifier = "hobbies"
   url = "/#hobbies"
   weight = 6

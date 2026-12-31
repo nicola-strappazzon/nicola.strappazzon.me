@@ -7,7 +7,7 @@ aliases: ["/about/"]
 hero:
   eyebrow: "Ingeniero de bases de datos · Barcelona"
   title: "Hola, soy Nicola. Llevo más de 20 años haciendo que las bases de datos aguanten."
-  lead: "Me especializo en bases de datos open source con sistemas de mucho tráfico. No me quedo en la base de datos: miro cómo la usa todo el sistema y, si hace falta un cambio en la arquitectura se trabaja para que sea rápida, fiable y pueda crecer. Aquí cuento lo que hago, lo que he construido y lo que me gusta. Si crees que puedo encajar en tu equipo o ayudarte con un proyecto, escríbeme."
+  lead: "Trabajo con distintos motores en sistemas de alto tráfico. Ayudo a los equipos a mejorar el rendimiento, planificar migraciones y adaptar la arquitectura a medida que crece el volumen de datos."
   tags: ["MySQL", "MariaDB", "ProxySQL", "PostgreSQL", "ClickHouse", "AWS", "Go"]
   primary: "Lo que hago"
   secondary: "Contacto"
